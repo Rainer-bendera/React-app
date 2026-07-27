@@ -1,11 +1,12 @@
+const App = () => {
 
-export const App = () => {
-
-  let users = ["user1", "user2", "user3"]
+  const btnClick = () => {
+    console.log("You Clicked Me")
+  }
+  
   return (
     <div>
-
-      {users.map((user) => {return <h2>{user}</h2>})}
+     <button onClick={ () => { btnClick()}}></button>
     </div>
   )
 }
