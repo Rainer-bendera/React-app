@@ -1,14 +1,36 @@
-const App = () => {
+const app = () => {
+        
+    let x = 0;
+        const clicked = () => {
+            alert("You Clicked Me");
+        }
 
-  const btnClick = () => {
-    console.log("You Clicked Me")
-  }
-  
-  return (
-    <div>
-     <button onClick={ () => { btnClick()}}></button>
-    </div>
-  )
+        return(
+
+            
+            <div>
+                {x}
+                <button onClick={ () => {clicked()}}>Click Me</button>
+            </div>
+        )
 }
 
-export default App
+export default app
+
+
+
+
+// const App = () => {
+
+//   const btnClick = () => {
+//     alert("You Clicked Me")
+//   }
+  
+//   return (
+//     <div>
+//      <button onClick={ () => { btnClick()}}>Click Me</button>
+//     </div>
+//   )
+// }
+
+// export default App

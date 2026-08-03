@@ -1,0 +1,15 @@
+button{
+    padding: 10px 30px;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;  
+}
