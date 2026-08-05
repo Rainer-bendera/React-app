@@ -1,36 +1,19 @@
+import { useState } from "react";
+const [x,setx] = useState(0);
 const app = () => {
-        
-    let x = 0;
-        const clicked = () => {
-            alert("You Clicked Me");
-        }
+    
+    const clicked = () =>{
+        let name = 'Rainer';
+        alert('clicked');
+        alert(name);
+        setx(x+1);
+    }
 
-        return(
-
-            
-            <div>
-                {x}
-                <button onClick={ () => {clicked()}}>Click Me</button>
-            </div>
-        )
+    return(
+        <div>
+            <button onClick={() => { clicked()}}>Click Here</button>
+        </div>
+    )
 }
 
-export default app
-
-
-
-
-// const App = () => {
-
-//   const btnClick = () => {
-//     alert("You Clicked Me")
-//   }
-  
-//   return (
-//     <div>
-//      <button onClick={ () => { btnClick()}}>Click Me</button>
-//     </div>
-//   )
-// }
-
-// export default App
+export default app;
